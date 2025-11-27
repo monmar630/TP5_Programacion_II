@@ -1,0 +1,26 @@
+# Archivos de NetBeans
+/nbproject/private/
+/build/
+/nbbuild/
+/dist/
+nbproject/project.private.properties
+
+# Archivos de Java
+*.class
+*.jar
+.idea/
+.vscode/
+*.iml
+out/
+*.war
+*.zip
+*.log
+.classpath
+.project
+.settings/
+/bin/
+target/
+
+
+# Otros archivos del sistema
+Thumbs.db
